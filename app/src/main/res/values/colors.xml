@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="dot_inactive">#BBDEFB</color>
+    <color name="bg">#F5FAFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#0D1B2A</color>
+    <color name="text_secondary">#5C6B7A</color>
+    <color name="success">#2ECC71</color>
+    <color name="white">#FFFFFF</color>
+</resources>

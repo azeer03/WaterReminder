@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WaterReminder</string>
+    <string name="tagline">Buvez mieux, chaque jour</string>
+
+    <!-- Onboarding -->
+    <string name="skip">Passer</string>
+    <string name="next">Suivant</string>
+    <string name="start">Commencer</string>
+    <string name="ob1_title">Suivez votre hydratation</string>
+    <string name="ob1_desc">Enregistrez chaque verre d\'eau et visualisez votre progression du jour.</string>
+    <string name="ob2_title">Soyez rappelé</string>
+    <string name="ob2_desc">Recevez des rappels réguliers pour ne plus oublier de boire.</string>
+    <string name="ob3_title">Créez une habitude</string>
+    <string name="ob3_desc">Consultez vos statistiques et gardez une série de jours réussis.</string>
+
+    <!-- Accueil -->
+    <string name="greeting">Bonjour, %1$s</string>
+    <string name="greeting_anonymous">Bonjour</string>
+    <string name="goal_today">Objectif du jour : %1$d ml</string>
+    <string name="of_goal">/ %1$d ml</string>
+    <string name="percent_format">%1$d %%</string>
+    <string name="ml_format">%1$d ml</string>
+    <string name="remaining">Encore %1$d ml pour atteindre votre objectif</string>
+    <string name="goal_reached">Objectif atteint, bravo !</string>
+    <string name="add_water">Ajouter de l\'eau</string>
+    <string name="last_entries">Derniers ajouts</string>
+    <string name="empty_entries">Aucun ajout aujourd\'hui</string>
+    <string name="delete">Supprimer</string>
+
+    <!-- Ajout -->
+    <string name="add_subtitle">Choisissez la quantité bue</string>
+    <string name="custom_amount">Quantité personnalisée (ml)</string>
+    <string name="confirm">Confirmer</string>
+    <string name="cancel">Annuler</string>
+    <string name="error_amount">Entrez une quantité entre 1 et 3000 ml</string>
+
+    <!-- Statistiques -->
+    <string name="stats_title">Statistiques</string>
+    <string name="stats_day">Jour</string>
+    <string name="stats_week">Semaine</string>
+    <string name="goal_line">Objectif</string>
+    <string name="stat_avg">Moyenne (ml)</string>
+    <string name="stat_best">Meilleur jour</string>
+    <string name="stat_streak">Série (jours)</string>
+
+    <!-- Réglages -->
+    <string name="settings_title">Réglages</string>
+    <string name="profile">Profil</string>
+    <string name="name_hint">Nom</string>
+    <string name="weight_hint">Poids (kg)</string>
+    <string name="daily_goal">Objectif quotidien</string>
+    <string name="suggest_goal">Calculer selon mon poids</string>
+    <string name="reminders">Rappels</string>
+    <string name="notifications">Notifications</string>
+    <string name="start_time">Début</string>
+    <string name="end_time">Fin</string>
+    <string name="frequency">Fréquence</string>
+    <string name="freq_30">30 min</string>
+    <string name="freq_60">1 h</string>
+    <string name="freq_120">2 h</string>
+    <string name="save">Enregistrer</string>
+    <string name="settings_saved">Réglages enregistrés</string>
+    <string name="error_weight">Entrez votre poids pour calculer l\'objectif</string>
+    <string name="error_time_range">L\'heure de fin doit être après l\'heure de début</string>
+
+    <!-- Navigation / notifications -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Réglages</string>
+    <string name="channel_name">Rappels d\'hydratation</string>
+    <string name="notif_title">C\'est l\'heure de boire de l\'eau</string>
+    <string name="notif_text">Encore %1$d ml pour atteindre votre objectif du jour.</string>
+</resources>
